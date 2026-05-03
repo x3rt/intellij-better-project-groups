@@ -3,7 +3,6 @@ package com.x3rt.betterprojectgroups
 import com.intellij.ide.ProjectGroup
 import com.intellij.ide.RecentProjectManagerState
 import com.intellij.ide.RecentProjectsManagerBase
-import com.intellij.openapi.actionSystem.ActionWrapperUtil
 import com.intellij.openapi.actionSystem.AnAction
 import com.intellij.openapi.actionSystem.AnActionEvent
 import com.intellij.openapi.actionSystem.PlatformDataKeys
@@ -55,9 +54,7 @@ class BetterProjectGroupsTest {
         val targetGroup = projectGroup("Open Source")
         recentProjectsManager().addGroup(targetGroup)
 
-        val action = AddToGroupActionGroup().singleChildForSelectedProject("Open Source")
-        ActionWrapperUtil.actionPerformed(TestActionEvent.createTestEvent(), action, action)
-
+        AddToGroupActionGroup().singleChildForSelectedProject("Open Source").actionPerformed(TestActionEvent())
         assertEquals(listOf(selectedProjectPath), targetGroup.projects)
     }
 
@@ -79,15 +76,14 @@ class BetterProjectGroupsTest {
         val currentGroup = projectGroup("Client Work", selectedProjectPath, "/x3rt/labapi")
         recentProjectsManager().addGroup(currentGroup)
 
-        val action = RemoveFromGroupActionGroup().singleChildForSelectedProject("Client Work")
-        ActionWrapperUtil.actionPerformed(TestActionEvent.createTestEvent(), action, action)
+        RemoveFromGroupActionGroup().singleChildForSelectedProject("Client Work").actionPerformed(TestActionEvent())
         assertEquals(listOf("/x3rt/labapi"), currentGroup.projects)
     }
 
     @Test
     fun testActionGroupsAreHiddenWhenNoProjectIsSelected() {
-        val addEvent = TestActionEvent.createTestEvent()
-        val removeEvent = TestActionEvent.createTestEvent()
+        val addEvent = TestActionEvent()
+        val removeEvent = TestActionEvent()
 
         AddToGroupActionGroup().update(addEvent)
         RemoveFromGroupActionGroup().update(removeEvent)
@@ -112,7 +108,7 @@ class BetterProjectGroupsTest {
             PlatformDataKeys.SELECTED_ITEM,
             selectedProjectPath,
         )
-        return TestActionEvent.createTestEvent(dataContext)
+        return TestActionEvent(dataContext)
     }
 
     private fun projectGroup(name: String, vararg projectPaths: String): ProjectGroup =
@@ -120,8 +116,7 @@ class BetterProjectGroupsTest {
             projectPaths.forEach(group::addProject)
         }
 
-    private fun recentProjectsManager(): RecentProjectsManagerBase =
-        RecentProjectsManagerBase.getInstanceEx()
+    private fun recentProjectsManager(): RecentProjectsManagerBase = RecentProjectsManagerBase.getInstanceEx()
 
     private fun resetRecentProjects() {
         recentProjectsManager().loadState(RecentProjectManagerState())
