@@ -1,4 +1,4 @@
-package com.github.x3rt.betterprojectgroups.actions
+package com.github.x3rt.betterprojectgroups.helper
 
 import com.intellij.ide.RecentProjectsManager
 import com.intellij.openapi.actionSystem.AnActionEvent

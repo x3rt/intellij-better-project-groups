@@ -1,5 +1,6 @@
 package com.github.x3rt.betterprojectgroups.actions
 
+import com.github.x3rt.betterprojectgroups.helper.ProjectActionUtil
 import com.intellij.ide.RecentProjectsManagerBase
 import com.intellij.openapi.actionSystem.ActionUpdateThread
 import com.intellij.openapi.actionSystem.AnAction
