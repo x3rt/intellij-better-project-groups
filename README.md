@@ -4,8 +4,8 @@
 # Better Project Groups IntelliJ Plugin
 
 ![Build](https://github.com/x3rt/intellij-better-project-groups/workflows/Build/badge.svg)
-[![Version](https://img.shields.io/jetbrains/plugin/v/MARKETPLACE_ID.svg)](https://plugins.jetbrains.com/plugin/MARKETPLACE_ID)
-[![Downloads](https://img.shields.io/jetbrains/plugin/d/MARKETPLACE_ID.svg)](https://plugins.jetbrains.com/plugin/MARKETPLACE_ID)
+[![Version](https://img.shields.io/jetbrains/plugin/v/31584.svg)](https://plugins.jetbrains.com/plugin/31584)
+[![Downloads](https://img.shields.io/jetbrains/plugin/d/31584.svg)](https://plugins.jetbrains.com/plugin/31584)
 
 <!-- Plugin description -->
 Allows adding a project to multiple groups in the 'Project Selection' welcome screen.
