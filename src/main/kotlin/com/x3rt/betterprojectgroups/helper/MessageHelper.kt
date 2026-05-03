@@ -1,4 +1,4 @@
-package com.github.x3rt.betterprojectgroups.helper
+package com.x3rt.betterprojectgroups.helper
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls

@@ -1,6 +1,6 @@
 <!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
-    <id>com.github.x3rt.betterprojectgroups</id>
+    <id>com.x3rt.betterprojectgroups</id>
     <name>Better Project Groups</name>
     <vendor>x3rt</vendor>
 
@@ -10,7 +10,7 @@
 
     <actions>
         <group id="BetterProjectGroups.AddToGroup"
-               class="com.github.x3rt.betterprojectgroups.actions.AddToGroupActionGroup"
+               class="com.x3rt.betterprojectgroups.actions.AddToGroupActionGroup"
                popup="true">
             <add-to-group group-id="WelcomeScreenRecentProjectActionGroup"
                           anchor="after"
@@ -18,7 +18,7 @@
         </group>
 
         <group id="BetterProjectGroups.RemoveFromGroup"
-               class="com.github.x3rt.betterprojectgroups.actions.RemoveFromGroupActionGroup"
+               class="com.x3rt.betterprojectgroups.actions.RemoveFromGroupActionGroup"
                popup="true">
             <add-to-group group-id="WelcomeScreenRecentProjectActionGroup"
                           anchor="after"
