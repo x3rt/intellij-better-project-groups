@@ -5,7 +5,7 @@ plugins {
     id("org.jetbrains.intellij.platform.settings") version "2.16.0"
 }
 
-rootProject.name = "intellij-better-project-organizing"
+rootProject.name = "intellij-better-project-groups"
 
 dependencyResolutionManagement {
     repositories {
