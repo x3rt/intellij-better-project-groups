@@ -1,4 +1,4 @@
-package com.github.x3rt.intellijbetterprojectorganizing.toolWindow
+package com.github.x3rt.betterprojectgroups.toolWindow
 
 import com.intellij.openapi.components.service
 import com.intellij.openapi.diagnostic.thisLogger
@@ -8,8 +8,8 @@ import com.intellij.openapi.wm.ToolWindowFactory
 import com.intellij.ui.components.JBLabel
 import com.intellij.ui.components.JBPanel
 import com.intellij.ui.content.ContentFactory
-import com.github.x3rt.intellijbetterprojectorganizing.MyBundle
-import com.github.x3rt.intellijbetterprojectorganizing.services.MyProjectService
+import com.github.x3rt.betterprojectgroups.MyBundle
+import com.github.x3rt.betterprojectgroups.services.MyProjectService
 import javax.swing.JButton
 
 

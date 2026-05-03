@@ -1,4 +1,4 @@
-package com.github.x3rt.intellijbetterprojectorganizing.startup
+package com.github.x3rt.betterprojectgroups.startup
 
 import com.intellij.openapi.diagnostic.thisLogger
 import com.intellij.openapi.project.Project

@@ -1,4 +1,4 @@
-package com.github.x3rt.intellijbetterprojectorganizing
+package com.github.x3rt.betterprojectgroups
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls

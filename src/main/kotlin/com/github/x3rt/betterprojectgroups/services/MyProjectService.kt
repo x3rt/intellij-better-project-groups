@@ -1,9 +1,9 @@
-package com.github.x3rt.intellijbetterprojectorganizing.services
+package com.github.x3rt.betterprojectgroups.services
 
 import com.intellij.openapi.components.Service
 import com.intellij.openapi.diagnostic.thisLogger
 import com.intellij.openapi.project.Project
-import com.github.x3rt.intellijbetterprojectorganizing.MyBundle
+import com.github.x3rt.betterprojectgroups.MyBundle
 
 @Service(Service.Level.PROJECT)
 class MyProjectService(project: Project) {
