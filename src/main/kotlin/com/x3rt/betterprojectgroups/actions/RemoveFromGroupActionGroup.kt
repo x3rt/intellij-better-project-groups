@@ -13,10 +13,7 @@ class RemoveFromGroupActionGroup : DefaultActionGroup() {
 
     override fun update(e: AnActionEvent) {
         val path = ProjectActionUtil.getSelectedProjectPath(e)
-        val manager = RecentProjectsManagerBase.getInstanceEx()
-        val isInAnyGroup = path != null && manager.groups.any { it.projects.contains(path) }
-
-        e.presentation.isEnabledAndVisible = isInAnyGroup
+        e.presentation.isEnabledAndVisible = path != null
     }
 
     override fun getChildren(e: AnActionEvent?): Array<AnAction> {
