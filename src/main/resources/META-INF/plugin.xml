@@ -9,7 +9,29 @@
     <resource-bundle>messages.MyBundle</resource-bundle>
 
     <extensions defaultExtensionNs="com.intellij">
-        <toolWindow factoryClass="com.github.x3rt.betterprojectgroups.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
-        <postStartupActivity implementation="com.github.x3rt.betterprojectgroups.startup.MyProjectActivity" />
+        <toolWindow factoryClass="com.github.x3rt.betterprojectgroups.toolWindow.MyToolWindowFactory"
+                    id="MyToolWindow"/>
+        <postStartupActivity implementation="com.github.x3rt.betterprojectgroups.startup.MyProjectActivity"/>
     </extensions>
+
+    <actions>
+        <group id="BetterProjectOrganizing.AddToGroup"
+               class="com.github.x3rt.betterprojectgroups.actions.AddToGroupActionGroup"
+               text="Add to Group"
+               popup="true">
+            <add-to-group group-id="WelcomeScreenRecentProjectActionGroup"
+                          anchor="after"
+                          relative-to-action="WelcomeScreen.MoveToGroup"/>
+        </group>
+
+        <group id="BetterProjectOrganizing.RemoveFromGroup"
+               class="com.github.x3rt.betterprojectgroups.actions.RemoveFromGroupActionGroup"
+               text="Remove from Group"
+               popup="true">
+            <add-to-group group-id="WelcomeScreenRecentProjectActionGroup"
+                          anchor="after"
+                          relative-to-action="BetterProjectOrganizing.AddToGroup"/>
+        </group>
+    </actions>
+
 </idea-plugin>
