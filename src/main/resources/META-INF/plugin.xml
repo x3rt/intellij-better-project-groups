@@ -6,25 +6,23 @@
 
     <depends>com.intellij.modules.platform</depends>
 
-    <resource-bundle>messages.MyBundle</resource-bundle>
+    <resource-bundle>messages.BetterProjectGroups</resource-bundle>
 
     <actions>
-        <group id="BetterProjectOrganizing.AddToGroup"
+        <group id="BetterProjectGroups.AddToGroup"
                class="com.github.x3rt.betterprojectgroups.actions.AddToGroupActionGroup"
-               text="Add to Group"
                popup="true">
             <add-to-group group-id="WelcomeScreenRecentProjectActionGroup"
                           anchor="after"
                           relative-to-action="WelcomeScreen.MoveToGroup"/>
         </group>
 
-        <group id="BetterProjectOrganizing.RemoveFromGroup"
+        <group id="BetterProjectGroups.RemoveFromGroup"
                class="com.github.x3rt.betterprojectgroups.actions.RemoveFromGroupActionGroup"
-               text="Remove from Group"
                popup="true">
             <add-to-group group-id="WelcomeScreenRecentProjectActionGroup"
                           anchor="after"
-                          relative-to-action="BetterProjectOrganizing.AddToGroup"/>
+                          relative-to-action="BetterProjectGroups.AddToGroup"/>
         </group>
     </actions>
 

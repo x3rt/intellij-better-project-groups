@@ -1,12 +1,12 @@
 package com.github.x3rt.betterprojectgroups.actions
 
 import com.intellij.ide.RecentProjectsManagerBase
-import com.intellij.openapi.actionSystem.ActionGroup
 import com.intellij.openapi.actionSystem.ActionUpdateThread
 import com.intellij.openapi.actionSystem.AnAction
 import com.intellij.openapi.actionSystem.AnActionEvent
+import com.intellij.openapi.actionSystem.DefaultActionGroup
 
-class AddToGroupActionGroup : ActionGroup("Add to Group", true) {
+class AddToGroupActionGroup : DefaultActionGroup() {
 
     override fun getActionUpdateThread(): ActionUpdateThread = ActionUpdateThread.BGT
 
